@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .silver-gradient {
+            background: linear-gradient(90deg, #ffffff 0%, #c7c6c6 100%);
+        }
+        .video-overlay {
+            background: linear-gradient(to bottom, rgba(19,19,19,0.4) 0%, rgba(19,19,19,0.95) 100%);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#5d5f5f",
+                    "surface-container-highest": "#353535",
+                    "on-primary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#e5e2e1",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "secondary-fixed-dim": "#c7c6c6",
+                    "on-secondary": "#2f3131",
+                    "tertiary-container": "#e5e2e1",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "primary-container": "#e2e2e2",
+                    "on-tertiary-container": "#656464",
+                    "on-primary": "#2f3131",
+                    "secondary-container": "#484949",
+                    "on-secondary-container": "#b8b8b8",
+                    "background": "#131313",
+                    "on-error": "#690005",
+                    "surface-container-high": "#2a2a2a",
+                    "error-container": "#93000a",
+                    "primary": "#ffffff",
+                    "on-primary-fixed": "#1a1c1c",
+                    "on-tertiary": "#313030",
+                    "surface": "#131313",
+                    "secondary": "#c7c6c6",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "on-surface": "#e2e2e2",
+                    "on-surface-variant": "#c4c7c8",
+                    "inverse-surface": "#e2e2e2",
+                    "inverse-on-surface": "#303030",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "outline-variant": "#444748",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#464747",
+                    "surface-bright": "#393939",
+                    "tertiary": "#ffffff",
+                    "on-primary-container": "#636565",
+                    "error": "#ffb4ab",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "on-background": "#e2e2e2",
+                    "surface-container": "#1f1f1f",
+                    "surface-tint": "#c6c6c7",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-fixed": "#e2e2e2",
+                    "secondary-fixed": "#e3e2e2",
+                    "surface-variant": "#353535",
+                    "outline": "#8e9192",
+                    "surface-container-low": "#1b1b1b",
+                    "surface-dim": "#131313"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1200px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "0.01em", "fontWeight": "700"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen relative flex flex-col">
+<!-- Background Video Container -->
+<div class="fixed inset-0 z-0">
+<div class="absolute inset-0 video-overlay z-10"></div>
+<!-- Using a placeholder for the background video as requested. Since the drive link cannot be directly embedded without a viewer wrapper, we use a styled background as fallback or descriptive div -->
+<div class="w-full h-full bg-black flex items-center justify-center overflow-hidden">
+<!-- Placeholder for background video provided in prompt -->
+<video class="w-full h-full object-cover opacity-60" autoplay loop muted playsinline>
+    <source src="Animação_logo_3d_202605111154.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+<!-- Top AppBar -->
+<!-- Main Content Canvas -->
+<main class="relative z-20 flex-grow flex flex-col items-center justify-center px-margin-mobile pt-24 pb-gutter">
+<div class="max-w-[400px] w-full flex flex-col items-center">
+<!-- Logo Section -->
+<div class="mb-8 relative flex items-center justify-center">
+<div class="absolute w-48 h-48 bg-primary/5 rounded-full blur-3xl"></div>
+<img class="w-32 h-32 md:w-40 md:h-40 relative z-10 drop-shadow-[0_0_30px_rgba(255,255,255,0.2)] rounded-full object-cover" data-alt="A premium 3D silver crown emblem centered on a dark obsidian background. The crown is designed with surgical precision, featuring sharp metallic edges and a high-gloss finish that reflects soft white studio lighting. It embodies authority and exclusivity, serving as the central visual anchor for a high-end private members club." src="https://lh3.googleusercontent.com/aida/ADBb0uibr9MLKyEz9_FyZL2zRTFt15_YnSCQi4Tjehm7W63BrBDbQ-M7RhVuurkLozYxKvoht5ePmmqxbK2o5UaYJYJrKLvpFqbMmKy151kcBzpDGigJPalYqM0PWNJwa-8bsAcbdfUSUHAKkvC1n0stA6es_JGH-zzVux0G-lfF2rlK1iSECETMrTmd904CYGZz1kbvP6Qgr3geeqjkzmihOpkS2N4gccq8GsjIFJXrWcbryOBJd6Y1_vnVXRRhHVz5IEQEIhLhilyLZw"/>
+</div>
+<!-- Identity Section -->
+<div class="text-center mb-12">
+<h1 class="font-headline-xl text-headline-xl text-primary mb-2">KING</h1>
+<p class="font-label-caps text-label-caps text-secondary tracking-[0.2em]">COMUNIDADE</p>
+</div>
+<!-- Action Buttons Group -->
+<div class="w-full space-y-4">
+<!-- CATALOG BUTTON -->
+<a class="silver-gradient flex items-center w-full rounded-full p-1.5 hover:scale-[0.98] transition-all duration-300 group shadow-lg shadow-white/5" href="https://drive.google.com/file/d/1AAamVWPcMxvov4jfx4_IAq6ilz7Qf9yZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+<div class="rounded-full w-12 h-12 flex items-center justify-center bg-white">
+<img alt="Catálogo" class="w-8 h-8 object-contain" src="catalogo_icon_1.png"/>
+</div>
+<span class="flex-grow text-center font-label-caps text-label-caps pr-12 text-[#000000]">CATÁLOGO</span>
+</a>
+<!-- WHATSAPP BUTTON -->
+<a class="silver-gradient flex items-center w-full rounded-full p-1.5 hover:scale-[0.98] transition-all duration-300 group shadow-lg shadow-white/5" href="https://wa.me/5521970239848" target="_blank" rel="noopener noreferrer">
+<div class="rounded-full w-12 h-12 flex items-center justify-center bg-white">
+<img alt="Whatsapp" class="w-8 h-8 object-contain" src="whatsapp_icon_matching.png"/>
+</div>
+<span class="flex-grow text-center font-label-caps text-label-caps pr-12 text-[#000000]">WHATSAPP</span>
+</a>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="relative z-20 bg-background border-t border-outline-variant/20 w-full mt-auto">
+    <div class="flex flex-row items-center justify-between w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-3 md:py-4">
+        <a href="index.html" class="font-headline-lg text-primary text-sm md:text-xl font-bold flex-1 text-left hover:opacity-80 transition-opacity">KING</a>
+        <div class="flex gap-2 sm:gap-4 md:gap-6 justify-center flex-1">
+            <a class="font-label-caps text-[8px] sm:text-[10px] md:text-xs text-on-surface-variant hover:text-primary transition-colors duration-200" href="privacy.html">PRIVACY</a>
+            <a class="font-label-caps text-[8px] sm:text-[10px] md:text-xs text-on-surface-variant hover:text-primary transition-colors duration-200" href="terms.html">TERMS</a>
+        </div>
+        <div class="font-label-caps text-[6px] sm:text-[8px] md:text-[10px] flex-1 text-right flex flex-col justify-end gap-1">
+            <span class="text-secondary opacity-60">© 2024 KING COMUNIDADE<span class="hidden md:inline">. ALL RIGHTS RESERVED.</span></span>
+            <span class="uppercase tracking-widest"><span class="text-secondary opacity-60">SITE DESENVOLVIDO POR</span> <a href="https://wa.me/5521991947186" target="_blank" rel="noopener noreferrer" class="text-secondary font-semibold hover:text-primary transition-colors duration-200">YURI ROSSI</a></span>
+        </div>
+    </div>
+</footer>
+</body></html>
